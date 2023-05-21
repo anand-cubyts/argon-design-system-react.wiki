@@ -5,8 +5,8 @@
 
 
 ## Params
-* type: `embed` -> if it has to be an embedded player, uses iframe | `player` -> uses [ReactPlayer](https://github.com/cookpete/react-player)
-* title: title of the player (string)
-* width: width of player (default 640px)
-* height: height of player (default 360px)
-* url : url of embed/direct file
+* `type`: `embed` -> if it has to be an embedded player, uses iframe | `player` -> uses [ReactPlayer](https://github.com/cookpete/react-player)
+* `title`: title of the player (string)
+* `width`: width of player (default 640px)
+* `height`: height of player (default 360px)
+* `url` : url of embed/direct file
