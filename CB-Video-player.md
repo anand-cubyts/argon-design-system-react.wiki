@@ -1,5 +1,6 @@
-# [CBVideoPlayer](https://github.com/Cubyts/cubyts/tree/main/byts/ui/src/components/CBVideoPlayer)
-shows video player for embedded and direct video files
+[CBVideoPlayer](https://github.com/Cubyts/cubyts/tree/main/byts/ui/src/components/CBVideoPlayer) shows video player for embedded and direct video files
+
+
 ![Screenshot_20230521_225654](https://github.com/anand-cubyts/argon-design-system-react/assets/109502328/5446da22-b4ca-40c7-9ce5-07a9754e1296)
 
 
